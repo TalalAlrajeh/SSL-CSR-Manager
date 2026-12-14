@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.csr
+*.pfx
+csr-output/
+health.json
+farm-health.json
+health.html
